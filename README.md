@@ -1,8 +1,8 @@
 # 🪄 오늘의 쓸모없는 지식
 
-💡 **The thumbnail grows the slowest, the middle nail the fastest, nearly 4 times faster than toenails.**
+💡 **President John F Kennedy could read 4 newspapers in 20 minutes.**
 
 ---
-⏳ 마지막 업데이트: 2026-12-02 20:49 UTC
+⏳ 마지막 업데이트: 2026-12-04 00:27 UTC
 
 Powered by [Useless Facts API](https://uselessfacts.jsph.pl/) · 자동화 봇
