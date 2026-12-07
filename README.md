@@ -1,8 +1,8 @@
 # 🪄 오늘의 쓸모없는 지식
 
-💡 **On the ground, a group of geese is a gaggle, in the sky it is a skein.**
+💡 **On average people fear spiders more than they do death.**
 
 ---
-⏳ 마지막 업데이트: 2026-12-06 06:37 UTC
+⏳ 마지막 업데이트: 2026-12-07 07:07 UTC
 
 Powered by [Useless Facts API](https://uselessfacts.jsph.pl/) · 자동화 봇
