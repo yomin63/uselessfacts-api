@@ -1,8 +1,8 @@
 # 🪄 오늘의 쓸모없는 지식
 
-💡 **The very first song played on MTV was `Video Killed The Radio Star` by the Buggles.**
+💡 **John Lennon`s first girlfriend was named Thelma Pickles.**
 
 ---
-⏳ 마지막 업데이트: 2026-12-30 05:36 UTC
+⏳ 마지막 업데이트: 2026-12-31 05:38 UTC
 
 Powered by [Useless Facts API](https://uselessfacts.jsph.pl/) · 자동화 봇
